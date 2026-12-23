@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Flagship Store — NN Fashion Gallery</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb center">
+          <a href="index.html">Home</a> <span>/</span> <span>Contact</span>
+        </div>
+        <h1>Visit &amp; Connect With Us</h1>
+        <p>Questions about sizing, custom bridal/event styling, or delivery? Our Colombo concierge team is happy to assist.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <span class="eyebrow" style="color:#DFC092">Flagship Gallery</span>
+            <h2>No. 42, Ward Place</h2>
+            <div class="contact-row">
+              <strong>Address</strong>
+              <p>No. 42, Ward Place, Colombo 07, Sri Lanka</p>
+            </div>
+            <div class="contact-row">
+              <strong>Phone &amp; WhatsApp</strong>
+              <a href="tel:+94771234567">+94 77 123 4567</a>
+            </div>
+            <div class="contact-row">
+              <strong>Email</strong>
+              <a href="mailto:hello@nnfashiongallery.lk">hello@nnfashiongallery.lk</a>
+            </div>
+            <div class="contact-row">
+              <strong>Boutique Hours</strong>
+              <p>Monday – Sunday: 10:00 AM – 8:30 PM</p>
+            </div>
+            <a href="https://wa.me/94771234567?text=Hello%20NN%20Fashion%20Gallery!%20I%20have%20an%20inquiry." target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
+              Chat Directly on WhatsApp
+            </a>
+          </div>
+
+          <form class="contact-form-card" id="contact-form">
+            <span class="eyebrow">Concierge Desk</span>
+            <h2 class="display-title" style="font-size:2.2rem">Send a Message</h2>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="ct-name">Your Name</label>
+                <input id="ct-name" class="form-input" required placeholder="Full name">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="ct-phone">Phone / WhatsApp</label>
+                <input id="ct-phone" class="form-input" placeholder="+94 77 ...">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ct-email">Email</label>
+              <input id="ct-email" type="email" class="form-input" required placeholder="you@email.com">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ct-topic">Topic</label>
+              <select id="ct-topic" class="form-select">
+                <option>Sizing &amp; Fit Advice</option>
+                <option>Order &amp; Delivery Status</option>
+                <option>Size Exchange Request</option>
+                <option>Private Appointment / Event Styling</option>
+                <option>Wholesale &amp; Collaborations</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="ct-message">Message</label>
+              <textarea id="ct-message" class="form-textarea" required placeholder="How can our team assist you?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <div id="contact-feedback" style="display:none;padding:12px 16px;background:#E8F1EB;color:#2E513A;border-radius:4px;font-size:0.88rem"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container" style="max-width:840px">
+        <div class="section-header-center">
+          <span class="eyebrow eyebrow-center">Quick Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion">
+          <div class="accordion-item open">
+            <button class="accordion-trigger"><span>How long does island-wide delivery take?</span><span>+</span></button>
+            <div class="accordion-content" style="max-height:180px">
+              <div class="accordion-content-inner">Orders within Colombo 01–15 qualify for same-day express courier when placed before 2:00 PM. Standard delivery to all other Sri Lankan districts takes 2–4 working days. Shipping is free on orders above Rs. 15,000.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger"><span>Do you offer Cash on Delivery (COD)?</span><span>+</span></button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">Yes! Cash on Delivery is available island-wide. You can also pay via direct bank transfer or order smoothly through WhatsApp.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger"><span>What is your exchange policy?</span><span>+</span></button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">Unworn pieces with original tags attached can be exchanged for a different size or style within 7 days of delivery. Bring it to our Ward Place boutique or arrange courier pickup via WhatsApp.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger"><span>Are your linen garments pre-shrunk?</span><span>+</span></button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">Yes — all European flax linen and silk-cotton garments are gently stonewashed prior to tailoring to soften the hand feel and minimize shrinkage.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+  <script>window.NNPageInit = () => window.NNPages.contact();</script>
+</body>
+</html>

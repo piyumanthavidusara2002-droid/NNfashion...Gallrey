@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NN Fashion Gallery — Contemporary Luxury Apparel · Colombo</title>
+  <meta name="description" content="Discover breathable European linens, tailored suiting, and contemporary festive attire at NN Fashion Gallery. Island-wide delivery &amp; Cash on Delivery.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- Hero Editorial Banner -->
+    <section class="hero">
+      <img src="assets/images/hero-main.jpg" alt="NN Fashion Gallery 2026 Campaign — Woman in champagne ivory linen wrap dress" class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow hero-eyebrow">New Season 2026 · Colombo</span>
+          <h1 class="hero-title">Timeless <em>Linen</em> &amp; Tailored Grace.</h1>
+          <p class="hero-desc">
+            Elevated wardrobe essentials designed for tropical elegance — crafted in breathable European flax linen, airy tailoring twill, and handloom silk blends.
+          </p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-light">Shop Collection</a>
+            <a href="collections.html" class="btn btn-outline-light">Explore Lookbook</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <strong>100%</strong>
+              <span>Breathable Fabrics</span>
+            </div>
+            <div class="hero-metric">
+              <strong>24H</strong>
+              <span>Colombo Express</span>
+            </div>
+            <div class="hero-metric">
+              <strong>COD</strong>
+              <span>Island-Wide Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Luxury Marquee Ticker -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-dot"></span> Monsoon Linen Edit 2026</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Free Island-Wide Delivery Over Rs. 15,000</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Use Code WELCOME15 For 15% Off</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Easy 7-Day Size Exchanges</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Order Directly via WhatsApp</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Monsoon Linen Edit 2026</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Free Island-Wide Delivery Over Rs. 15,000</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Use Code WELCOME15 For 15% Off</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Easy 7-Day Size Exchanges</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> Order Directly via WhatsApp</span>
+      </div>
+    </div>
+
+    <!-- Shop By Category -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Wardrobes</span>
+            <h2 class="section-title">Shop by Category</h2>
+          </div>
+          <a href="shop.html" class="link-arrow">View All Pieces →</a>
+        </div>
+
+        <div class="category-grid">
+          <a href="shop.html?category=women" class="category-card reveal">
+            <img src="assets/images/prod-linen-dress.jpg" alt="Women's Linen Dresses" loading="lazy">
+            <div class="category-card-content">
+              <span>New Arrivals</span>
+              <h3>Women's Edit</h3>
+              <div class="cat-cta">Explore →</div>
+            </div>
+          </a>
+
+          <a href="shop.html?category=men" class="category-card reveal">
+            <img src="assets/images/prod-men-blazer.jpg" alt="Tailored Menswear Blazers" loading="lazy">
+            <div class="category-card-content">
+              <span>Smart Tailoring</span>
+              <h3>Menswear</h3>
+              <div class="cat-cta">Explore →</div>
+            </div>
+          </a>
+
+          <a href="shop.html?category=ethnic" class="category-card reveal">
+            <img src="assets/images/prod-men-kurta.jpg" alt="Festive Heritage Kurtas" loading="lazy">
+            <div class="category-card-content">
+              <span>Artisan Series</span>
+              <h3>Ethnic &amp; Festive</h3>
+              <div class="cat-cta">Explore →</div>
+            </div>
+          </a>
+
+          <a href="shop.html?category=capsule" class="category-card reveal">
+            <img src="assets/images/editorial-boutique.jpg" alt="Signature Wardrobe Capsule" loading="lazy">
+            <div class="category-card-content">
+              <span>Ward Place Edit</span>
+              <h3>Signature Capsule</h3>
+              <div class="cat-cta">Explore →</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Launch Collection (Filterable) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Signature Launch Edit</span>
+            <h2 class="section-title">Featured Arrivals</h2>
+          </div>
+          <div class="filter-tabs" id="home-filter-tabs">
+            <button class="filter-tab active" data-cat="all">All</button>
+            <button class="filter-tab" data-cat="women">Women</button>
+            <button class="filter-tab" data-cat="men">Men</button>
+            <button class="filter-tab" data-cat="ethnic">Festive</button>
+            <button class="filter-tab" data-cat="capsule">Capsule</button>
+          </div>
+        </div>
+
+        <div class="product-grid cols-3" id="home-featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- Split Editorial Campaign Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="split-banner reveal">
+          <div class="split-banner-media">
+            <img src="assets/images/prod-blazer-set.jpg" alt="Colombo Tailoring Double-Breasted Sand Blazer Set" loading="lazy">
+          </div>
+          <div class="split-banner-body">
+            <span class="eyebrow">Colombo Tailoring 2026</span>
+            <h2>Architectural Silhouettes, Softened for the Tropics.</h2>
+            <p>
+              Our double-breasted sand tailoring set and unstructured espresso linen blazer bring European precision to breathable island fabrics. Discover effortless drape crafted to move with you from morning studio calls to sunset receptions.
+            </p>
+            <div class="promo-highlight">First Order · Use Code WELCOME15</div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+              <a href="shop.html?collection=Colombo%20Tailoring" class="btn btn-gold">Shop Tailoring</a>
+              <a href="about.html" class="btn btn-outline-light">Our Craftsmanship</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Favorites -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Most Loved</span>
+            <h2 class="section-title">Client Favorites</h2>
+            <p class="section-subtitle">The most requested pieces from our Ward Place flagship boutique.</p>
+          </div>
+          <a href="shop.html" class="link-arrow">Shop Full Catalog →</a>
+        </div>
+
+        <div class="product-grid cols-3" id="home-bestsellers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Why NN Fashion Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow eyebrow-center">The NN Standard</span>
+          <h2 class="section-title">Thoughtful Details, Start to Finish</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-item reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 4v10l-7 4-7-4V7l7-4z"/><path d="M12 12l7-4M12 12v9M12 12L5 8"/></svg>
+            </div>
+            <h3>Boutique Packaging</h3>
+            <p>Every order arrives pressed inside a reusable NN breathable muslin garment bag — ready to gift or wear.</p>
+          </div>
+          <div class="pillar-item reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h13v10H3z"/><path d="M16 10h4l1 3v4h-5z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="17.5" cy="17.5" r="1.5"/></svg>
+            </div>
+            <h3>Island-Wide Express</h3>
+            <p>Same-day courier across Colombo 01–15 and tracked 2–4 business day delivery to every district in Sri Lanka.</p>
+          </div>
+          <div class="pillar-item reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg>
+            </div>
+            <h3>7-Day Size Exchange</h3>
+            <p>Not quite your perfect drape? Swap sizes smoothly within 7 days via courier pickup or in-store visit.</p>
+          </div>
+          <div class="pillar-item reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <h3>Personal Styling Help</h3>
+            <p>Chat directly with our Ward Place stylists on WhatsApp for fabric notes, measurements, and quick ordering.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow eyebrow-center">Client Voices</span>
+          <h2 class="section-title">Loved Across the Island</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">“The linen quality is unreal — feels like a European boutique piece tailored specifically for Sri Lankan weather. Delivered to Colombo 05 the very next morning.”</p>
+            <div class="testimonial-author">
+              <div><strong>Dilini Perera</strong><span>Colombo 05</span></div>
+              <span class="verified-tag">Verified Buyer</span>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">“Wore the Savile Sand Blazer Set to a gallery launch and received nonstop compliments. Crisp stitching, breathable lining, and gorgeous packaging.”</p>
+            <div class="testimonial-author">
+              <div><strong>Amaya Jayawardena</strong><span>Kandy</span></div>
+              <span class="verified-tag">Verified Buyer</span>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-quote">“Ordered the Ceylon Festive Kurta via WhatsApp with Cash on Delivery. Subtle tonal embroidery and super soft silk-cotton blend — easily my new go-to store.”</p>
+            <div class="testimonial-author">
+              <div><strong>Kavindu Silva</strong><span>Galle</span></div>
+              <span class="verified-tag">Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIP Newsletter -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <span class="eyebrow eyebrow-center">NN Private Circle</span>
+          <h2>Unlock 15% Off Your First Order</h2>
+          <p>Receive private early access to seasonal linen drops, Colombo trunk shows, and styling notes — no clutter, just timeless wardrobe updates.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+            <button type="submit" class="btn btn-primary">Join Circle</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+  <script>window.NNPageInit = () => window.NNPages.home();</script>
+</body>
+</html>

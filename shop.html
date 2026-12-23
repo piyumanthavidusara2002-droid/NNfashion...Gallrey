@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Collection — NN Fashion Gallery</title>
+  <meta name="description" content="Browse women's linen dresses, tailored blazers, men's resort wear, and festive kurtas at NN Fashion Gallery.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb center">
+          <a href="index.html">Home</a> <span>/</span> <span>Shop</span>
+        </div>
+        <h1>The Collection</h1>
+        <p>Curated linen dresses, structured tailoring, and contemporary festive attire — ready for island-wide delivery.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="shop-layout">
+          <!-- Filter Sidebar -->
+          <aside class="shop-sidebar" id="shop-sidebar" aria-label="Product Filters">
+            <div style="display:flex;align-items:center;justify-content:space-between">
+              <strong style="font-size:0.78rem;letter-spacing:0.16em;text-transform:uppercase">Filters</strong>
+              <button class="remove-link" id="sidebar-reset-btn">Reset</button>
+              <button class="icon-btn mobile-filter-btn" id="mobile-filter-close" aria-label="Close filters">×</button>
+            </div>
+
+            <div class="filter-group">
+              <h4>Category</h4>
+              <div class="filter-list">
+                <button data-filter-cat="all" class="active">All Pieces</button>
+                <button data-filter-cat="women">Women's Edit</button>
+                <button data-filter-cat="men">Menswear</button>
+                <button data-filter-cat="ethnic">Ethnic &amp; Festive</button>
+                <button data-filter-cat="capsule">Signature Capsule</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h4>Collection</h4>
+              <div class="filter-list">
+                <button data-filter-col="all" class="active">All Collections</button>
+                <button data-filter-col="Monsoon Linen Edit">Monsoon Linen Edit</button>
+                <button data-filter-col="Colombo Tailoring">Colombo Tailoring</button>
+                <button data-filter-col="Festive Heritage">Festive Heritage</button>
+                <button data-filter-col="Signature Capsule">Signature Capsule</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h4>Size</h4>
+              <div class="size-pills">
+                <button class="size-pill" data-filter-size="XS">XS</button>
+                <button class="size-pill" data-filter-size="S">S</button>
+                <button class="size-pill" data-filter-size="M">M</button>
+                <button class="size-pill" data-filter-size="L">L</button>
+                <button class="size-pill" data-filter-size="XL">XL</button>
+                <button class="size-pill" data-filter-size="XXL">XXL</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h4>Max Price <span id="filter-price-label" style="color:var(--accent-gold-dark)">Rs. 30,000</span></h4>
+              <input type="range" id="filter-price" class="price-slider" min="5000" max="30000" step="500" value="30000">
+              <div class="price-range-meta"><span>Rs. 5,000</span><span>Rs. 30,000</span></div>
+            </div>
+
+            <div class="filter-group">
+              <label style="display:flex;align-items:center;gap:10px;font-size:0.86rem;cursor:pointer">
+                <input type="checkbox" id="filter-sale-only" style="accent-color:var(--bg-dark);width:16px;height:16px">
+                <span>Show Archive Sale Only</span>
+              </label>
+            </div>
+          </aside>
+
+          <!-- Main Catalog Area -->
+          <div>
+            <div class="shop-toolbar">
+              <div class="shop-toolbar-left">
+                <button class="btn btn-outline btn-sm mobile-filter-btn" id="mobile-filter-open">Filters</button>
+                <span id="shop-result-count" style="font-size:0.84rem;color:var(--text-secondary)">6 pieces shown</span>
+              </div>
+              <div class="shop-toolbar-right">
+                <input type="search" id="shop-search" class="shop-search-inline" placeholder="Search styles...">
+                <select id="shop-sort" class="form-select" style="width:auto;padding:9px 14px;font-size:0.84rem">
+                  <option value="featured">Sort: Featured</option>
+                  <option value="newest">Sort: Newest</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="rating">Top Rated</option>
+                </select>
+                <div class="view-toggle" aria-label="Grid layout">
+                  <button data-grid-cols="2">2</button>
+                  <button data-grid-cols="3" class="active">3</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="active-chips" id="active-filter-chips"></div>
+            <div class="product-grid cols-3" id="shop-products-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+  <script>window.NNPageInit = () => window.NNPages.shop();</script>
+</body>
+</html>
